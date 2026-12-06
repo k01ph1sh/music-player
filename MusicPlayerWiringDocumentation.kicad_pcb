@@ -3675,10 +3675,10 @@
 			(uuid "f7c3a825-f02d-4771-a0bc-9b3db058d078")
 		)
 		(fp_text user "GND"
-			(at 5 7 180)
+			(at 14.016 3.734 180)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "ab0bb50f-b5c5-41ac-869d-b0cbd686d09e")
+			(uuid "459d165d-4007-4d39-b4aa-952d3297c110")
 			(effects
 				(font
 					(size 1 1)
@@ -3688,10 +3688,10 @@
 			)
 		)
 		(fp_text user "GND"
-			(at -8 7 180)
+			(at 5 7 180)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "459d165d-4007-4d39-b4aa-952d3297c110")
+			(uuid "ab0bb50f-b5c5-41ac-869d-b0cbd686d09e")
 			(effects
 				(font
 					(size 1 1)
@@ -3910,7 +3910,7 @@
 	(footprint "customButton:Custom_buttonTHT"
 		(layer "F.Cu")
 		(uuid "f0f96b94-bf05-4d93-8230-c23ae848ae58")
-		(at 206.508 72.54 -90)
+		(at 184.492 75.806 -90)
 		(property "Reference" "LS1"
 			(at 0 -0.5 270)
 			(unlocked yes)
@@ -4082,7 +4082,7 @@
 			)
 			(polygon
 				(pts
-					(xy 207.778 69.407951) (xy 207.778 75.84) (xy 206.238 75.84) (xy 206.238 69.407951)
+					(xy 185.762 72.673951) (xy 185.762 79.106) (xy 184.222 79.106) (xy 184.222 72.673951)
 				)
 			)
 		)
@@ -4907,36 +4907,52 @@
 		(uuid "ff5bf72d-20a1-44de-85cc-b1d168566a27")
 	)
 	(segment
-		(start 208.056 74.04)
+		(start 207.363 77.711)
 		(end 211.034 74.04)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U1-SPK1)")
-		(uuid "4803c128-24de-40c2-aaec-98af2f80d0ff")
+		(uuid "2f9a19f1-9106-4867-ad8e-e955fef7e39d")
 	)
 	(segment
-		(start 207.016 75.08)
-		(end 208.056 74.04)
+		(start 185 78.346)
+		(end 185.635 77.711)
 		(width 0.2)
 		(layer "F.Cu")
 		(net "Net-(U1-SPK1)")
-		(uuid "9f3e0d96-6d37-4357-b2ac-0d1fe99bd25e")
+		(uuid "8944e5a5-b185-4a69-a86f-5da3702765b9")
 	)
 	(segment
-		(start 207.016 70.254)
-		(end 208.31 68.96)
+		(start 185.635 77.711)
+		(end 207.363 77.711)
 		(width 0.2)
 		(layer "F.Cu")
-		(net "Net-(U1-SPK2)")
-		(uuid "b95630c9-4ea0-42c8-9b67-b8d1ad0a25df")
+		(net "Net-(U1-SPK1)")
+		(uuid "eaa89726-8086-4402-bcce-8eca3b57248c")
 	)
 	(segment
-		(start 208.31 68.96)
+		(start 207.109 72.885)
 		(end 211.034 68.96)
 		(width 0.2)
-		(layer "F.Cu")
+		(layer "B.Cu")
 		(net "Net-(U1-SPK2)")
-		(uuid "d599d366-3826-4add-a722-838e4539a0f2")
+		(uuid "010da1d1-5c72-48a7-88ee-77fa540141b9")
+	)
+	(segment
+		(start 185.635 72.885)
+		(end 207.109 72.885)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(U1-SPK2)")
+		(uuid "340cc850-60e6-4638-ae1d-e84d10e45c58")
+	)
+	(segment
+		(start 185 73.52)
+		(end 185.635 72.885)
+		(width 0.2)
+		(layer "B.Cu")
+		(net "Net-(U1-SPK2)")
+		(uuid "d78ccc9b-497d-41bc-9c63-cf19bc346865")
 	)
 	(embedded_fonts no)
 )
