@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "722037a4-4ad7-47b9-b261-52889dbe8420")
+		(uuid "13754514-a6bf-4cb3-b748-9b31ca1990a2")
 		(effects
 			(font
 				(size 1 1)
@@ -20,7 +20,7 @@
 		(at 0 1 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "9a5ecf7e-12a7-4bf4-a631-0e9626802994")
+		(uuid "38da6bfb-67db-436c-a1c3-aaaa9183055d")
 		(effects
 			(font
 				(size 1 1)
@@ -33,7 +33,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "6b7ee8b3-92ca-4416-bf33-26755187b6c7")
+		(uuid "9630498b-fc29-4a81-aee1-a89719c13fa8")
 		(effects
 			(font
 				(size 1 1)
@@ -46,7 +46,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "04f05781-58b8-42dd-883b-fe7c25a0f865")
+		(uuid "b3e7dddd-1772-41ee-89c4-11601adbe16e")
 		(effects
 			(font
 				(size 1 1)
@@ -54,53 +54,93 @@
 			)
 		)
 	)
-	(attr smd)
+	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -3.03 -1.21)
-		(end -3.03 0.2)
+		(start -3.354836 -1.282818)
+		(end -3.354836 0.272818)
 		(stroke
-			(width 0.1)
+			(width 0.110329)
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "4ce7ed4c-16bf-4b50-bc57-c3c529ac556d")
+		(uuid "00a586c4-7986-4e0b-a5e8-c7e4fede7ae8")
 	)
 	(fp_line
-		(start -3.03 0.2)
-		(end 3.26 0.2)
+		(start -3.354836 0.272818)
+		(end 3.584836 0.272818)
 		(stroke
-			(width 0.1)
+			(width 0.110329)
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "0c234670-4037-4176-b50c-173135990bac")
+		(uuid "f38dd662-5910-498d-b10c-b13f2c95a409")
 	)
 	(fp_line
-		(start 3.26 -1.21)
-		(end -3.03 -1.21)
+		(start 3.584836 -1.282818)
+		(end -3.354836 -1.282818)
 		(stroke
-			(width 0.1)
+			(width 0.110329)
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "8830de06-8974-4429-9510-11f98abd9041")
+		(uuid "f58da8e7-3a2c-4106-a4ca-cfd7331badf4")
 	)
 	(fp_line
-		(start 3.26 0.2)
-		(end 3.26 -1.21)
+		(start 3.584836 0.272818)
+		(end 3.584836 -1.282818)
 		(stroke
-			(width 0.1)
+			(width 0.110329)
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "8cb0429d-74bb-4022-8deb-43d8d5d7258c")
+		(uuid "71d725e4-9682-4bed-ba16-34da43430329")
+	)
+	(fp_line
+		(start -3.5 -1.4)
+		(end 3.7 -1.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "e02cf976-7493-4cd8-987a-951ec25b523e")
+	)
+	(fp_line
+		(start -3.5 0.4)
+		(end -3.5 -1.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "7fb25e9a-444f-49cc-a9b0-d53cc1c79932")
+	)
+	(fp_line
+		(start 3.7 -1.4)
+		(end 3.7 0.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "5a81f198-110f-4239-9407-ba4c38b0942b")
+	)
+	(fp_line
+		(start 3.7 0.4)
+		(end -3.5 0.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "c97f137c-3005-4317-b8c8-ae4a4500c742")
 	)
 	(fp_text user "GND"
-		(at -3.5 -2 0)
+		(at -3.5 -1.37 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "f58854e4-014d-424f-8d7d-5bacae74a74c")
+		(uuid "24ec6e89-efd3-4061-96c1-35566821d1ed")
 		(effects
 			(font
 				(size 1 1)
@@ -110,10 +150,10 @@
 		)
 	)
 	(fp_text user "PIN"
-		(at 0.7 -2 0)
+		(at 0.7 -1.39 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "c37e8542-fc61-4d68-a2db-d8c5dae4793f")
+		(uuid "03d30938-95ac-4f92-830d-cc8dc4f8dc22")
 		(effects
 			(font
 				(size 1 1)
@@ -126,7 +166,7 @@
 		(at 0 2.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "2c77b7fd-dbad-4a76-b2be-29c38bd8dc03")
+		(uuid "de419ce7-8c35-494e-86af-6949b31c2ad3")
 		(effects
 			(font
 				(size 1 1)
@@ -141,7 +181,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
-		(uuid "4cd36f6d-31f8-4c83-b21d-7974dfe3dd18")
+		(uuid "05a9811e-3cd2-476b-a39f-c118d138860f")
 	)
 	(pad "2" thru_hole circle
 		(at 2.54 -0.508)
@@ -150,37 +190,7 @@
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
-		(uuid "bd55cdf1-f834-47a1-beb0-163388234c5c")
-	)
-	(zone
-		(layer "F.SilkS")
-		(uuid "90ca295e-3e4f-4e29-8d0b-624a1107e87a")
-		(hatch edge 0.5)
-		(connect_pads
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(keepout
-			(tracks allowed)
-			(vias allowed)
-			(pads not_allowed)
-			(copperpour allowed)
-			(footprints not_allowed)
-		)
-		(placement
-			(enabled no)
-			(sheetname "")
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 0)
-		)
-		(polygon
-			(pts
-				(xy -3.03 -1.21) (xy 3.26 -1.21) (xy 3.26 0.2) (xy -3.03 0.2)
-			)
-		)
+		(uuid "e05d7bbc-ee46-4fa3-b155-db76e41642b7")
 	)
 	(embedded_fonts no)
 )
