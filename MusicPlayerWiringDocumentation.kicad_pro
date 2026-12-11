@@ -524,7 +524,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "/home/k01/Desktop/MUSICPLAYERMAN/",
+      "plot": "",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -661,7 +661,7 @@
         "uuid": "1daa5bb3-22f2-46b2-bd4b-00f86342d5be"
       }
     ],
-    "used_designators": "LS1,R1-5,SW1-5,M1-3,U1,A1",
+    "used_designators": "A1,U1,M1-3,SW1-5,R1-5,LS1",
     "variants": []
   },
   "sheets": [
